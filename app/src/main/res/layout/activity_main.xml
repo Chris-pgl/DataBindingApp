@@ -16,6 +16,10 @@
             name="person"
             type="com.example.databindingapp.Person"
             />
+        <variable
+            name="clickHandler"
+            type="com.example.databindingapp.MyClickHandler"
+            />
     </data>
 
 <androidx.constraintlayout.widget.ConstraintLayout
@@ -26,6 +30,7 @@
     tools:context=".MainActivity">
 
     <TextView
+        android:id="@+id/textView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@{person.name}"
@@ -33,6 +38,18 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btn_clic"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="152dp"
+        android:layout_marginTop="92dp"
+        android:onClick="@{clickHandler.onButtonClick}"
+        android:text="Click Me!"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView"
+        tools:ignore="MissingConstraints,OnClick" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
 </layout>

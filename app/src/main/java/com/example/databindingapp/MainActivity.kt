@@ -37,6 +37,10 @@ class MainActivity : AppCompatActivity() {
         activityBinding.person = p1
 
 
+        /**
+         * associo anche il clickListener di MyClickHandler
+         */
+        activityBinding.clickHandler = MyClickHandler(this)
 
     }
 }
