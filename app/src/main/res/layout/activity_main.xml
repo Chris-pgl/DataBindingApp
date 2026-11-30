@@ -14,8 +14,8 @@
     <data>
         <variable
             name="person"
-            type="com.example.databindingapp.Person" />
-
+            type="com.example.databindingapp.Person"
+            />
     </data>
 
 <androidx.constraintlayout.widget.ConstraintLayout
